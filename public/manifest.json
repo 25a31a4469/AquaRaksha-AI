@@ -1,0 +1,18 @@
+{
+  "name": "AquaRaksha AI – Your Farm's Smart Guardian",
+  "short_name": "AquaRaksha AI",
+  "description": "Telugu-first Intelligent Fish & Shrimp Farm Early Warning System for Andhra Pradesh Farmers",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#F0F9FF",
+  "theme_color": "#0F3D6E",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
